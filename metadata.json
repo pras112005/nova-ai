@@ -1,0 +1,6 @@
+{
+  "name": "Nova - Sassy AI Companion",
+  "description": "A low-latency, real-time voice AI assistant with a witty and bold personality, powered by Gemini Live.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["live_audio"]
+}
